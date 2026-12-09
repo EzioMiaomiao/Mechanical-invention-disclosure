@@ -1,6 +1,9 @@
 ---
 name: mechanical-invention-disclosure
 description: 从机械结构或以机构为主的机电装置资料起草、续写或审阅中文发明专利底书。可直接接手零散草图、样机影像和随手记录，先还原装配与动作，写出有依据的内容，再集中核实影响主方案的问题。
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # 机械结构类发明专利底书写作指南

@@ -1,6 +1,6 @@
 # 机械结构发明专利底书 Skill
 
-[快速开始](#快速开始)　·　[完整示例](examples/dust-tray/README.md)　·　[Word 模板](mechanical-invention-disclosure/assets/机械结构发明专利底书模板.docx)　·　[讨论与引用](#讨论与引用)　·　[开源初衷](#为什么开源这个-skill)　·　[个人简历与作品](docs/chen-pengzhen-resume.pdf)
+[下载 Skill](https://github.com/EzioMiaomiao/Mechanical-invention-disclosure/releases/latest/download/mechanical-invention-disclosure.zip)　·　[快速开始](#快速开始)　·　[完整示例](examples/dust-tray/README.md)　·　[Word 模板](mechanical-invention-disclosure/assets/机械结构发明专利底书模板.docx)　·　[讨论与引用](#讨论与引用)　·　[开源初衷](#为什么开源这个-skill)　·　[个人简历与作品](docs/chen-pengzhen-resume.pdf)
 
 从装配图、样机影像和零散记录起草中文机械发明专利底书。AI 先还原结构和动作，写出有依据的内容，发明人只需确认会影响技术方案的关键信息。
 
@@ -10,7 +10,7 @@
 
 **1. 让 AI 读到 Skill**
 
-先[下载仓库](https://github.com/EzioMiaomiao/Mechanical-invention-disclosure-/archive/refs/heads/main.zip)并解压。只需使用里面的 [mechanical-invention-disclosure](mechanical-invention-disclosure) 文件夹。
+[下载 Skill 安装包](https://github.com/EzioMiaomiao/Mechanical-invention-disclosure/releases/latest/download/mechanical-invention-disclosure.zip)并解压，得到 [mechanical-invention-disclosure](mechanical-invention-disclosure) 文件夹。需要指定版本时，可在[版本发布页](https://github.com/EzioMiaomiao/Mechanical-invention-disclosure/releases)选择。
 
 - **支持 Agent Skills 的工具**　按工具的安装方式导入整个文件夹，保留 `SKILL.md`、`references/` 和 `assets/` 的相对位置。
 - **普通 AI 对话**　把 [SKILL.md](mechanical-invention-disclosure/SKILL.md) 和 [两份写作指南](mechanical-invention-disclosure/references) 作为附件发给 AI，或直接粘贴内容。需要按模板排版时，再附上 [Word 模板](mechanical-invention-disclosure/assets/机械结构发明专利底书模板.docx)。
@@ -37,9 +37,15 @@
 
 ## 讨论与引用
 
-- [参与讨论](https://github.com/EzioMiaomiao/Mechanical-invention-disclosure-/discussions)　欢迎分享使用经验、提问，或讨论 AI 在哪一步误解了结构。比如，它把装配定位销当成了工作限位件。
-- [报告问题](https://github.com/EzioMiaomiao/Mechanical-invention-disclosure-/issues)　遇到可复现的错误，请写明使用的工具、AI 的原判断和正确的结构关系。讨论和问题均公开，请用脱敏示意图或虚构案例，避免上传未公开的发明资料。
-- [引用本项目](CITATION.cff)　可在仓库首页选择 **Cite this repository**，复制 APA 或 BibTeX 引用。需要标明实际使用的版本时，请附上对应的[提交记录](https://github.com/EzioMiaomiao/Mechanical-invention-disclosure-/commits/main/)链接。
+- [参与讨论](https://github.com/EzioMiaomiao/Mechanical-invention-disclosure/discussions)　欢迎分享使用经验、提问，或讨论 AI 在哪一步误解了结构。比如，它把装配定位销当成了工作限位件。
+- [报告问题](https://github.com/EzioMiaomiao/Mechanical-invention-disclosure/issues)　遇到可复现的错误，请写明使用的工具、AI 的原判断和正确的结构关系。讨论和问题均公开，请用脱敏示意图或虚构案例，避免上传未公开的发明资料。
+- [引用本项目](CITATION.cff)　可在仓库首页选择 **Cite this repository**，复制 APA 或 BibTeX 引用。引用具体版本时，请附上对应的[发布记录](https://github.com/EzioMiaomiao/Mechanical-invention-disclosure/releases/tag/v1.0.0)或[提交记录](https://github.com/EzioMiaomiao/Mechanical-invention-disclosure/commits/main/)链接。
+
+## 许可范围
+
+[MIT 许可证](LICENSE)仅适用于 [mechanical-invention-disclosure](mechanical-invention-disclosure) 目录内的 Skill、写作指南和 Word 模板。使用、修改或分发时，请保留版权声明和许可文本。
+
+个人简历、项目作品、署名文章、说明图及其他目录中的材料均不在上述授权范围内，相关权利由各自权利人保留。
 
 ## 为什么开源这个 Skill
 
