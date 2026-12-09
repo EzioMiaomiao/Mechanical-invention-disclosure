@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "如在论文、技术报告或项目中使用本 Skill，请引用本仓库，并注明所用版本或提交记录。"
+type: software
+title: "机械结构发明专利底书 Skill"
+authors:
+  - family-names: "陈"
+    given-names: "鹏臻"
+repository-code: "https://github.com/EzioMiaomiao/Mechanical-invention-disclosure-"
+url: "https://github.com/EzioMiaomiao/Mechanical-invention-disclosure-"
+abstract: "根据装配图、样机影像和发明人记录还原机械结构与工作过程，核实关键事实，起草中文机械结构发明专利技术底书。"
+keywords:
+  - "机械设计"
+  - "专利技术交底书"
+  - "Agent Skills"
